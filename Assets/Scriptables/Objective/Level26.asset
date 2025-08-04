@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c06ed7bc3a413541b40c280dcdaa864, type: 3}
+  m_Name: Level26
+  m_EditorClassIdentifier: 
+  Level: Level 26
+  Instructions: 'Level 26: A research lab has four workstations that need to form
+    a network where data can be shared in either direction. Connect the workstations
+    so that each one links to its two closest neighbors.'
+  Trivia_: "Ring Topology\r\nIn a Ring Topology, it forms a ring connecting devices
+    with exactly two neighboring devices.\_\r\n"
+  requirement:
+  - item: 3
+    connections:
+    - targetconnections: 0
+      amount: 2
+  - item: 3
+    connections:
+    - targetconnections: 3
+      amount: 1
+    - targetconnections: 0
+      amount: 1
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 1
+    - targetconnections: 3
+      amount: 1
+  SpawnAnObject: 1
+  ObjectToSpawn: 

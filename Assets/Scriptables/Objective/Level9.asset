@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c06ed7bc3a413541b40c280dcdaa864, type: 3}
+  m_Name: Level9
+  m_EditorClassIdentifier: 
+  Level: Level 9
+  Instructions: 'Level 9: A home network with three devices needs to be set up for
+    basic internet sharing. The client prefers a minimal and cost-effective setup.'
+  Trivia_: 'Bus Topology
+
+    Bus Topology is a network type in which every computer
+    and network device is connected to a single cable.
+
+'
+  requirement:
+  - item: 4
+    connections:
+    - targetconnections: 1
+      amount: 1
+    - targetconnections: 5
+      amount: 1
+    - targetconnections: 0
+      amount: 1
+  - item: 1
+    connections:
+    - targetconnections: 4
+      amount: 1
+  - item: 5
+    connections:
+    - targetconnections: 4
+      amount: 1
+  - item: 0
+    connections:
+    - targetconnections: 4
+      amount: 1
+  SpawnAnObject: 0
+  ObjectToSpawn: 

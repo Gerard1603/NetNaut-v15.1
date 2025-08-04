@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c06ed7bc3a413541b40c280dcdaa864, type: 3}
+  m_Name: Level15
+  m_EditorClassIdentifier: 
+  Level: Level 15
+  Instructions: 'Level 15: An expanding business wants to combine its existing star
+    topology network with a new department that requires bus topology.'
+  Trivia_: "Level 15\r\nHybrid Topology is\_a network structure that combines multiple
+    network topologies, such as star, ring, bus, or mesh, to create a network that's
+    stronger than any of its individual components.\r\n"
+  requirement:
+  - item: 3
+    connections:
+    - targetconnections: 0
+      amount: 5
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 1
+    - targetconnections: 3
+      amount: 1
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 1
+    - targetconnections: 3
+      amount: 1
+  SpawnAnObject: 0
+  ObjectToSpawn: 

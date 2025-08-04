@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c06ed7bc3a413541b40c280dcdaa864, type: 3}
+  m_Name: Level22
+  m_EditorClassIdentifier: 
+  Level: Level 22
+  Instructions: 'Level 22: You are designing a network for a college campus with
+    four buildings. Each building needs to be able to communicate with the other
+    buildings and the main administration building. To reduce costs, you decide to
+    create a network that connects each building only to its nearest neighbor.
+
+'
+  Trivia_: "Ring Topology\r\nIn a Ring Topology, it forms a ring connecting devices
+    with exactly two neighboring devices.\_\r\n"
+  requirement:
+  - item: 3
+    connections:
+    - targetconnections: 0
+      amount: 6
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+    - targetconnections: 3
+      amount: 1
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+    - targetconnections: 3
+      amount: 1
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+    - targetconnections: 3
+      amount: 1
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+    - targetconnections: 3
+      amount: 1
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+    - targetconnections: 3
+      amount: 1
+  - item: 0
+    connections:
+    - targetconnections: 0
+      amount: 2
+    - targetconnections: 3
+      amount: 1
+  SpawnAnObject: 0
+  ObjectToSpawn: 
